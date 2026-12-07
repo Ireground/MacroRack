@@ -542,8 +542,8 @@ void ModStrip::paint (Graphics& g)
     {
         g.setColour (Pal::dim);
         g.setFont (uiFont (13.0f * uiScale));
-        g.drawText ("No modulator: the knob works as a plain macro. Pick LFO, ADSR or Follower to make it move on its own.",
-                    controlsArea, Justification::centredLeft);
+        g.drawFittedText ("No modulator: the knob works as a plain macro.\nPick LFO, ADSR or Follower to make it move on its own.",
+                          controlsArea, Justification::centredLeft, 2);
     }
     else if (shownType == mods::follower)
     {
